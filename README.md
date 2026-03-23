@@ -47,8 +47,8 @@ Développeur full‑stack en formation. J’attache de l’importance à la **qu
 | Type | Lien |
 |------|------|
 | Portfolio | https://timothee.dev |
-| LinkedIn | [à remplacer par ton profil LinkedIn] |
-| Email | [à remplacer par ton adresse email] |
+| LinkedIn | www.linkedin.com/timothéeklaus |
+| Email | timotheeklaus@gmail.com |
 
 ---
 
