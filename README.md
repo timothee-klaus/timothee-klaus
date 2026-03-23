@@ -21,20 +21,24 @@ Développeur full‑stack passionné, j'écris du code lisible, testé et mainte
 
 ---
 
-## 🛠️ Compétences & Technologies
-### Langages & Frameworks
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,flutter,dart,java,spring,kotlin,cpp,py,fastapi" />
-  </a>
-</p>
+### 🛠️ Compétences & Technologies
 
-### Outils & DevOps
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netty,postman,mysql,postgres,mongodb,linux" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Langages & Frameworks</b><br/><br/>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,flutter,dart,java,spring,kotlin,cpp" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Outils & DevOps</b><br/><br/>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netty,postman,mysql,postgres,mongodb,linux" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
