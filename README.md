@@ -52,7 +52,7 @@ Développeur full‑stack passionné, j'écris du code lisible, testé et mainte
 ## 📧 Contact
 <p align="center">
   <a href="https://klaus.software">
-    <img src="https://img.shields.io/badge/Portfolio-timothee.dev-blue?style=for-the-badge&logo=react&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-klaus.software-blue?style=for-the-badge&logo=react&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/timothéeklaus">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
