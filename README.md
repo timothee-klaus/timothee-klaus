@@ -1,7 +1,6 @@
 # <p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3178C6&center=true&vCenter=true&width=600&lines=Bonjour,+je+suis+Timoth%C3%A9e+Klaus;D%C3%A9veloppeur+Full-Stack;%C3%89tudiant+en+G%C3%A9nie+Logiciel" alt="Typing SVG" /></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Located-Togo-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Stack-Flutter%20|%20React%20|%20SpringBoot-0f172a?style=for-the-badge" />
 </p>
 
