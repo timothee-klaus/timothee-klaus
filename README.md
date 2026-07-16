@@ -12,10 +12,6 @@ Développeur full‑stack passionné, j'écris du code lisible, testé et mainte
 
 ## 📊 Statistiques GitHub
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=timothee-klaus&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=timothee-klaus&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
